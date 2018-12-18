@@ -1,4 +1,4 @@
-##Introduction
+## Introduction
 In this module we're going to start talking about posting data into our API. Now so far we've worked on building out a RESTful API with Node and Express and we've implemented the Get verbs, which allows people to pull data from our API, but we're going to start talking about the Post verb in this module where we're going to let them add new items to our list through the HTTP Post verb. We're going to test everything with Postman, which is a Chrome extension that allows us to replicate all of the different HTTP verbs and not just the get, which is what we've been able to do so far in the browser, and by the time we're done with this our app.js file is going to be kind of unruly, so we're going to start talking about how to clean that up and segregate different pieces of our application into different files.
 
 ## Using Body-parser
